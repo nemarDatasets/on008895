@@ -1,30 +1,115 @@
 {
   "version": "2.0",
-  "dataset_id": "on008895",
-  "source": "openneuro",
-  "source_id": "ds008895",
+  "pipeline_stage": "validated",
   "title": "An EEG Dataset of Overt and Covert Speech Recorded with Tripolar Concentric Ring Electrodes",
-  "authors": {
-    "Paras Qadir Memon": {},
-    "Shoaib Memon": {},
-    "Walter G. Besio": {},
-    "Charles W. Anderson": {}
-  },
   "license": "CC0",
   "dataset_type": "raw",
+  "authors": {
+    "Paras Qadir Memon": {
+      "orcid": "0009-0005-8629-0073",
+      "affiliations": [
+        {
+          "name": "Department of Computer Science, Colorado State University, Fort Collins, CO 80523, USA"
+        }
+      ]
+    },
+    "Shoaib Memon": {
+      "orcid": "0009-0009-3905-5889",
+      "affiliations": [
+        {
+          "name": "University of Arkansas at Little Rock, Little Rock, AR 72204, USA"
+        }
+      ]
+    },
+    "Walter G. Besio": {},
+    "Charles W. Anderson": {
+      "orcid": "0000-0001-7392-3840",
+      "affiliations": [
+        {
+          "name": "Department of Computer Science, Colorado State University, Fort Collins, CO 80523, USA"
+        }
+      ]
+    }
+  },
   "related_identifiers": [
     {
       "identifier": "10.18112/openneuro.ds008895.v1.0.1",
       "identifier_type": "DOI",
-      "relation_type": "IsIdenticalTo"
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.3390/s26134084",
+      "identifier_type": "DOI",
+      "relation_type": "References"
+    },
+    {
+      "identifier": "10.3390/s26206587",
+      "identifier_type": "DOI",
+      "relation_type": "References"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/on008895",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/on008895",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.21105/joss.01896",
+      "identifier_type": "DOI",
+      "relation_type": "References"
+    },
+    {
+      "identifier": "10.1038/s41597-019-0104-8",
+      "identifier_type": "DOI",
+      "relation_type": "References"
     }
   ],
-  "pipeline_stage": "seeded",
-  "bids_version": "1.9.0",
-  "recording_modality": [
+  "resource_type_general": "Dataset",
+  "modalities": [
     "eeg"
   ],
-  "datatypes": [
-    "eeg"
-  ]
+  "resource_type_specific": "EEG Dataset",
+  "sizes": [
+    "39.93 KB (7 files)"
+  ],
+  "formats": [
+    ".DS_Store",
+    ".eeg",
+    ".fif",
+    ".json",
+    ".md",
+    ".py",
+    ".tsv",
+    ".vhdr",
+    ".vmrk"
+  ],
+  "description": "EEG recordings from 16 adults performing picture naming aloud (overt speech) or silently (covert speech), acquired with tripolar concentric ring electrodes (TCREs). Each TCRE yields a tripolar signal, which estimates the surface Laplacian, and an emulated conventional disc signal at the same scalp position, so Laplacian and conventional EEG can be compared directly. Raw BIDS data are provided along with cleaned epochs as derivatives.",
+  "methods_description": "Four runs of 50 picture-naming trials per participant (two overt, two covert), each trial with a 3.5 s picture and 2.5 s rest. EEG was recorded with a BrainAmp amplifier at 1000 or 2500 Hz from four TCRE arrays centred on F4, P6, F3 and P5, with a right mastoid reference and ground. Two EOG channels were recorded in some participants. Derived epochs were notch filtered at 60 Hz and band-pass filtered at 1-40 Hz.",
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "tripolar concentric ring electrodes"
+    },
+    {
+      "term": "overt speech"
+    },
+    {
+      "term": "covert speech"
+    },
+    {
+      "term": "surface Laplacian"
+    },
+    {
+      "term": "Speech",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D013060"
+    }
+  ],
+  "source_hash": "9a6f795f530939cd2f3a8f26653f5ea954ec43a3a66deb6871008659d3d65aad"
 }
