@@ -1,30 +1,121 @@
 {
   "version": "2.0",
-  "dataset_id": "on008895",
-  "source": "openneuro",
-  "source_id": "ds008895",
+  "pipeline_stage": "validated",
   "title": "An EEG Dataset of Overt and Covert Speech Recorded with Tripolar Concentric Ring Electrodes",
-  "authors": {
-    "Paras Qadir Memon": {},
-    "Shoaib Memon": {},
-    "Walter G. Besio": {},
-    "Charles W. Anderson": {}
-  },
   "license": "CC0",
   "dataset_type": "raw",
+  "authors": {
+    "Paras Qadir Memon": {
+      "orcid": "0009-0005-8629-0073",
+      "affiliations": [
+        {
+          "name": "Department of Computer Science, Colorado State University, Fort Collins, CO 80523, USA"
+        }
+      ]
+    },
+    "Shoaib Memon": {
+      "orcid": "0009-0009-3905-5889",
+      "affiliations": [
+        {
+          "name": "University of Arkansas at Little Rock, Little Rock, AR 72204, USA"
+        }
+      ]
+    },
+    "Walter G. Besio": {},
+    "Charles W. Anderson": {
+      "orcid": "0000-0001-7392-3840",
+      "affiliations": [
+        {
+          "name": "Department of Computer Science, Colorado State University, Fort Collins, CO 80523, USA"
+        }
+      ]
+    }
+  },
   "related_identifiers": [
     {
       "identifier": "10.18112/openneuro.ds008895.v1.0.1",
       "identifier_type": "DOI",
-      "relation_type": "IsIdenticalTo"
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.3390/s26134084",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.3390/s26206587",
+      "identifier_type": "DOI",
+      "relation_type": "References"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/on008895",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/on008895",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.21105/joss.01896",
+      "identifier_type": "DOI",
+      "relation_type": "References"
+    },
+    {
+      "identifier": "10.1038/s41597-019-0104-8",
+      "identifier_type": "DOI",
+      "relation_type": "References"
     }
   ],
-  "pipeline_stage": "seeded",
-  "bids_version": "1.9.0",
-  "recording_modality": [
+  "resource_type_general": "Dataset",
+  "modalities": [
     "eeg"
   ],
-  "datatypes": [
-    "eeg"
-  ]
+  "resource_type_specific": "EEG Dataset",
+  "sizes": [
+    "13.76 GB (68 files)"
+  ],
+  "formats": [
+    ".DS_Store",
+    ".eeg",
+    ".fif",
+    ".json",
+    ".md",
+    ".py",
+    ".tsv",
+    ".vhdr",
+    ".vmrk",
+    ".yml"
+  ],
+  "description": "EEG recordings from 16 adults performing overt and covert picture-naming, acquired with tripolar concentric ring electrodes (TCREs) placed in four arrays over F4, P6, F3 and P5. Each TCRE yields a tripolar signal, which estimates the surface Laplacian, and an emulated conventional disc signal at the same scalp position, so the two kinds of EEG can be compared directly. The dataset includes raw BIDS data and cleaned epochs derivatives.",
+  "methods_description": "Participants completed 4 runs of 50 trials each (2 overt and 2 covert). Each trial showed a picture for 3.5 s while the participant named it aloud or silently, followed by a 2.5 s grey rest screen. Data were recorded with a BrainAmp amplifier and BrainVision Recorder at 1000 or 2500 Hz, with reference and ground on the right mastoid. TCRE outer diameters were 4 or 10 mm, with 5 to 8 electrodes per array. Derivatives are epochs from -0.5 to 2.5 s around picture onset, 60 Hz notch filtered and band-pass filtered at 1-40 Hz.",
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "tripolar concentric ring electrodes"
+    },
+    {
+      "term": "overt speech"
+    },
+    {
+      "term": "covert speech"
+    },
+    {
+      "term": "surface Laplacian"
+    },
+    {
+      "term": "Speech",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D013060"
+    },
+    {
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
+    }
+  ],
+  "source_hash": "9a6f795f530939cd2f3a8f26653f5ea954ec43a3a66deb6871008659d3d65aad"
 }
