@@ -23,12 +23,13 @@
       "CodeURL": "https://mne.tools/mne-bids/"
     }
   ],
-  "DatasetDOI": "doi:10.18112/openneuro.ds008895.v1.0.1",
+  "DatasetDOI": "10.82901/nemar.on008895",
   "SourceDatasets": [
     {
       "DOI": "doi:10.18112/openneuro.ds008895.v1.0.1",
       "URL": "https://openneuro.org/datasets/ds008895/versions/1.0.1",
       "Version": "1.0.1"
     }
-  ]
+  ],
+  "Version": "1.0.0"
 }
