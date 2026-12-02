@@ -2,6 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "An EEG Dataset of Overt and Covert Speech Recorded with Tripolar Concentric Ring Electrodes",
+  "description": "EEG recordings from 16 adults performing overt and covert picture-naming, acquired with tripolar concentric ring electrodes (TCREs). Each TCRE yields a tripolar signal (an estimate of the surface Laplacian) and an emulated conventional disc signal from the same scalp position, so Laplacian and conventional EEG can be compared directly. Four arrays centred on F4, P6, F3 and P5 were used, with 4 mm or 10 mm electrodes. Cleaned epochs are provided as derivatives.",
+  "methods_description": "Participants completed 4 runs of 50 picture-naming trials (2 overt, 2 covert). Each trial showed a picture for 3.5 s followed by a 2.5 s grey screen. EEG was recorded with a BrainAmp amplifier and BrainVision Recorder at 1000 or 2500 Hz, referenced to the right mastoid, with EOG channels in some participants. Derivative epochs were notch filtered at 60 Hz and band-pass filtered at 1-40 Hz.",
   "license": "CC0",
   "dataset_type": "raw",
   "authors": {
@@ -31,6 +33,28 @@
       ]
     }
   },
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "tripolar concentric ring electrodes"
+    },
+    {
+      "term": "overt speech"
+    },
+    {
+      "term": "covert speech"
+    },
+    {
+      "term": "surface Laplacian"
+    },
+    {
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.18112/openneuro.ds008895.v1.0.1",
@@ -40,7 +64,7 @@
     {
       "identifier": "10.3390/s26134084",
       "identifier_type": "DOI",
-      "relation_type": "IsDescribedBy"
+      "relation_type": "References"
     },
     {
       "identifier": "10.3390/s26206587",
@@ -69,10 +93,10 @@
     }
   ],
   "resource_type_general": "Dataset",
+  "resource_type_specific": "EEG Dataset",
   "modalities": [
     "eeg"
   ],
-  "resource_type_specific": "EEG Dataset",
   "sizes": [
     "13.76 GB (68 files)"
   ],
@@ -88,34 +112,5 @@
     ".vmrk",
     ".yml"
   ],
-  "description": "EEG recordings from 16 adults performing overt and covert picture-naming, acquired with tripolar concentric ring electrodes (TCREs) placed in four arrays over F4, P6, F3 and P5. Each TCRE yields a tripolar signal, which estimates the surface Laplacian, and an emulated conventional disc signal at the same scalp position, so the two kinds of EEG can be compared directly. The dataset includes raw BIDS data and cleaned epochs derivatives.",
-  "methods_description": "Participants completed 4 runs of 50 trials each (2 overt and 2 covert). Each trial showed a picture for 3.5 s while the participant named it aloud or silently, followed by a 2.5 s grey rest screen. Data were recorded with a BrainAmp amplifier and BrainVision Recorder at 1000 or 2500 Hz, with reference and ground on the right mastoid. TCRE outer diameters were 4 or 10 mm, with 5 to 8 electrodes per array. Derivatives are epochs from -0.5 to 2.5 s around picture onset, 60 Hz notch filtered and band-pass filtered at 1-40 Hz.",
-  "keywords": [
-    {
-      "term": "EEG"
-    },
-    {
-      "term": "tripolar concentric ring electrodes"
-    },
-    {
-      "term": "overt speech"
-    },
-    {
-      "term": "covert speech"
-    },
-    {
-      "term": "surface Laplacian"
-    },
-    {
-      "term": "Speech",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D013060"
-    },
-    {
-      "term": "Electroencephalography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
-    }
-  ],
-  "source_hash": "9a6f795f530939cd2f3a8f26653f5ea954ec43a3a66deb6871008659d3d65aad"
+  "source_hash": "767bfa5ba05324ef458a045f06a6e127952c2fab5a4569aed4cb43f17c48e8a2"
 }
