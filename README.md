@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.on008895-blue)](https://doi.org/10.82901/nemar.on008895)
+
 An EEG Dataset of Overt and Covert Speech Recorded with Tripolar Concentric Ring Electrodes
 ============================================================================================
 
